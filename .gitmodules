@@ -1,0 +1,3 @@
+[submodule "vendor/MengToSkills"]
+	path = vendor/MengToSkills
+	url = https://github.com/MengTo/Skills.git
